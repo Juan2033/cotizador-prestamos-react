@@ -4,7 +4,7 @@ Aplicación para cotizar préstamos en tiempo real. Permite seleccionar el monto
 
 ## 🚀 Demo
 
-[Ver demo en vivo](#) <!-- reemplaza con tu link de Netlify/Vercel -->
+https://cotizador-prestamos-react-jcbc.netlify.app/
 
 ## 🛠️ Tecnologías
 
